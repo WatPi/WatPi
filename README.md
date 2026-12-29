@@ -3,6 +3,10 @@
 
 <img src="https://drive.google.com/uc?export=view&id=1U7BfQFTtq6tILO2u3wQhVaDdJX-rdBgZcw" with="360">
 
+<p align="center">
+  <a href="https://watpi.com"><img src="docs/site/watpi.webp" alt="The WatPi website" width="640"></a>
+</p>
+
 ## Project Overview
 This little robot called **WatPi** is assembled using a Raspberry Pi 3, a PiCamera, a DC motor HAT, a chassis kit, and a pair of googly eyes.
 WatPi is controlled using a web app powered by Django. On the "dashboard" page of the web app, the user can drive the WatPi using a virtual game control panel. The user can also take pictures and see what WatPi sees when it's roaming around in the world. WatPi can also tell what's in the picture, and complement on the scenes it sees. It might say, for instance, "hey, nice ceiling!", or "hey, nice robot!".
